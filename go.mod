@@ -4,7 +4,7 @@ go 1.19
 
 require (
 	github.com/go-ozzo/ozzo-validation v3.6.0+incompatible
-	github.com/gorilla/websocket v1.5.0
+	github.com/gorilla/websocket v1.5.3
 	github.com/rs/zerolog v1.28.0
 	github.com/stretchr/testify v1.8.1
 )
